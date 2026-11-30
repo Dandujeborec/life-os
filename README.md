@@ -1,2 +1,2 @@
-# LIFE OS 3.0 Blue Premium
-Nahraj všech sedm souborů do kořene existujícího GitHub Pages repozitáře. Před aktualizací exportuj zálohu v Nastavení. Stejný klíč life-os-v1 zachovává stará data. Šifrování je volitelné, AES-GCM s PBKDF2; zapomenuté heslo nelze obnovit. Export JSON je nešifrovaný. Fotky jsou komprimované, limit 12; kapacita závisí na prohlížeči. Kalkulačka mzdy je orientační. Bez serveru a synchronizace. Před použitím citlivých dat otestuj zálohu a odemknutí. Návrat na starou verzi po zapnutí šifrování není podporován bez obnovy nešifrované zálohy.
+# LIFE OS 4.0 – Blue Evolution
+GitHub Pages, lokální data. Zachovává klíč life-os-v1 a šifrování v3. Nové sekce Budoucnost a Návyky, volitelné animace. Před aktualizací exportujte zálohu; JSON není šifrovaný. Prognózy bez úroků a inflace. Historie návyků se počítá pro aktuálně evidované návyky.
