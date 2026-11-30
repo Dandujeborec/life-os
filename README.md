@@ -1,3 +1,2 @@
-# LIFE OS
-
-Osobní dashboard v češtině. Data jsou lokální, bez účtu a synchronizace. GitHub Pages: Settings → Pages → Deploy from a branch → main → / (root).
+# LIFE OS 2.0
+Statická česká aplikace pro GitHub Pages. Nahraj všech sedm souborů do kořene stávajícího repozitáře. Používá původní klíč localStorage life-os-v1 a zachovává původní pole. Před aktualizací si v konzoli prohlížeče na původní stránce můžeš uložit výstup `localStorage.getItem('life-os-v1')` do souboru JSON. Neodstraňuj data prohlížeče. Po nasazení obnov stránku. Zálohy v Nastavení. Mzda je orientační, příplatky ruční; připomínky pouze v aplikaci. Žádné účty ani synchronizace.
