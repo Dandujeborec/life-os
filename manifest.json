@@ -3,8 +3,8 @@
   "short_name": "LIFE OS",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0b101b",
-  "theme_color": "#0b101b",
+  "background_color": "#080f1c",
+  "theme_color": "#080f1c",
   "icons": [
     {
       "src": "icon.svg",
