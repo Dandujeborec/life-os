@@ -1,0 +1,42 @@
+{
+  "name": "life-os",
+  "version": "5.0.0",
+  "description": "LIFE OS 5.0 - Blue Nexus",
+  "main": "main.js",
+  "author": "Dandujeborec",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.lifeos.app",
+    "productName": "LIFE OS",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "style.css",
+      "app.js",
+      "manifest.json",
+      "sw.js",
+      "icon.svg",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
